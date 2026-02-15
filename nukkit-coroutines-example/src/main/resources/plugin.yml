@@ -1,0 +1,8 @@
+name: NukkitCoroutineExample
+author: alvin0319
+main: org.delightmc.coroutines.NukkitCoroutinesExample
+version: 1.0.0
+api: 2.0.0
+
+depend:
+  - KotlinRuntimeProvider

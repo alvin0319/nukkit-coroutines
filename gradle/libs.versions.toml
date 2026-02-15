@@ -1,0 +1,13 @@
+[versions]
+kotlin = "2.3.0"
+powernukkitx = "2.0.0-SNAPSHOT"
+kotlinx-coroutines-core = "1.10.2"
+shadow = "9.3.0"
+
+[plugins]
+kotlin = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }
+shadow = { id = "com.gradleup.shadow", version.ref = "shadow" }
+
+[libraries]
+powernukkitx = { group = "org.powernukkitx", name = "server", version.ref = "powernukkitx"}
+kotlinx-coroutines-core = { group = "org.jetbrains.kotlinx", name = "kotlinx-coroutines-core-jvm", version.ref = "kotlinx-coroutines-core" }
