@@ -1,11 +1,11 @@
 package dev.minjae.nukkit
 
-import cn.nukkit.command.Command
-import cn.nukkit.command.CommandSender
-import cn.nukkit.command.tree.ParamList
-import cn.nukkit.command.utils.CommandLogger
-import cn.nukkit.plugin.Plugin
-import cn.nukkit.utils.TextFormat
+import org.powernukkitx.command.Command
+import org.powernukkitx.command.CommandSender
+import org.powernukkitx.command.tree.ParamList
+import org.powernukkitx.command.utils.CommandLogger
+import org.powernukkitx.plugin.Plugin
+import org.powernukkitx.utils.TextFormat
 
 abstract class SuspendingCommand @JvmOverloads constructor(
     protected val plugin: Plugin,

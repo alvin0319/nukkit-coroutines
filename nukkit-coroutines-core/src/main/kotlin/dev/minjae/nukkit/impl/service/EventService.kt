@@ -1,13 +1,13 @@
 package dev.minjae.nukkit.impl.service
 
-import cn.nukkit.Server
-import cn.nukkit.event.Event
-import cn.nukkit.event.EventHandler
-import cn.nukkit.event.EventPriority
-import cn.nukkit.event.Listener
-import cn.nukkit.plugin.EventExecutor
-import cn.nukkit.plugin.Plugin
-import cn.nukkit.utils.EventException
+import org.powernukkitx.Server
+import org.powernukkitx.event.Event
+import org.powernukkitx.event.EventHandler
+import org.powernukkitx.event.EventPriority
+import org.powernukkitx.event.Listener
+import org.powernukkitx.plugin.EventExecutor
+import org.powernukkitx.plugin.Plugin
+import org.powernukkitx.utils.EventException
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.CoroutineStart
 import kotlinx.coroutines.launch

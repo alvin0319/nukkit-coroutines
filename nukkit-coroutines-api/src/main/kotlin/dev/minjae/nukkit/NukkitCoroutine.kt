@@ -1,6 +1,6 @@
 package dev.minjae.nukkit
 
-import cn.nukkit.plugin.Plugin
+import org.powernukkitx.plugin.Plugin
 
 interface NukkitCoroutine {
     companion object {

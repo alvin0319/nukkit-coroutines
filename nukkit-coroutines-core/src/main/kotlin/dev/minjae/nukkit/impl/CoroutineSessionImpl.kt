@@ -1,8 +1,8 @@
 package dev.minjae.nukkit.impl
 
-import cn.nukkit.Server
-import cn.nukkit.event.Listener
-import cn.nukkit.plugin.Plugin
+import org.powernukkitx.Server
+import org.powernukkitx.event.Listener
+import org.powernukkitx.plugin.Plugin
 import dev.minjae.nukkit.CoroutineSession
 import dev.minjae.nukkit.NukkitCoroutineConfiguration
 import dev.minjae.nukkit.NukkitCoroutineExceptionEvent
