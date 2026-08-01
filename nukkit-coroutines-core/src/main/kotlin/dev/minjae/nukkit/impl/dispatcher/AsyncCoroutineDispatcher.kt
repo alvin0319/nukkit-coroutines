@@ -1,7 +1,7 @@
 package dev.minjae.nukkit.impl.dispatcher
 
-import cn.nukkit.Server
-import cn.nukkit.plugin.Plugin
+import org.powernukkitx.Server
+import org.powernukkitx.plugin.Plugin
 import kotlinx.coroutines.CoroutineDispatcher
 import kotlinx.coroutines.Runnable
 import kotlin.coroutines.CoroutineContext

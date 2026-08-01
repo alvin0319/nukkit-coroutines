@@ -1,6 +1,6 @@
 package dev.minjae.nukkit.impl
 
-import cn.nukkit.plugin.Plugin
+import org.powernukkitx.plugin.Plugin
 import dev.minjae.nukkit.CoroutineSession
 import dev.minjae.nukkit.NukkitCoroutine
 import java.util.concurrent.ConcurrentHashMap

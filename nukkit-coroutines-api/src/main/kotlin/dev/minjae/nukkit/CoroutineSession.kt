@@ -1,7 +1,7 @@
 package dev.minjae.nukkit
 
-import cn.nukkit.event.Listener
-import cn.nukkit.plugin.Plugin
+import org.powernukkitx.event.Listener
+import org.powernukkitx.plugin.Plugin
 import kotlinx.coroutines.CoroutineScope
 import kotlin.coroutines.CoroutineContext
 

@@ -1,6 +1,6 @@
 package dev.minjae.nukkit
 
-import cn.nukkit.plugin.PluginBase
+import org.powernukkitx.plugin.PluginBase
 import kotlinx.coroutines.runBlocking
 
 abstract class SuspendingPlugin : PluginBase() {

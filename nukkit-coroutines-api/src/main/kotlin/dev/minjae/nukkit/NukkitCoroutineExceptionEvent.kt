@@ -1,8 +1,8 @@
 package dev.minjae.nukkit
 
-import cn.nukkit.event.Event
-import cn.nukkit.event.HandlerList
-import cn.nukkit.plugin.Plugin
+import org.powernukkitx.event.Event
+import org.powernukkitx.event.HandlerList
+import org.powernukkitx.plugin.Plugin
 
 class NukkitCoroutineExceptionEvent(
     val plugin: Plugin,
